@@ -1,0 +1,109 @@
+.crud-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+
+.crud-table th,
+.crud-table td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+}
+
+.crud-table thead th {
+  background: #f4f4f4;
+}
+
+tfoot td {
+  background: #fafafa;
+}
+
+input {
+  width: 100%;
+  padding: 4px;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  font-family: Arial;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.crud-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.crud-table th,
+.crud-table td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+}
+
+.crud-table thead th {
+  background: #f4f4f4;
+}
+
+tfoot td {
+  background: #fafafa;
+}
+
+input {
+  width: 100%;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 0.3rem 0.7rem;
+  margin-right: 0.3rem;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+}
+
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.modal label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.modal input {
+  width: 100%;
+}
+
+.modal-preview {
+  margin: 0.5rem 0 1rem;
+  text-align: center;
+}
+
+.modal-actions {
+  text-align: right;
+}
